@@ -5,6 +5,6 @@ Artificial intelligence prediction of animal Species
 | Name | Role | GitHub |
 | :--- | :--- | :--- |
 | **Amitansh Dhairya** | **Project Leader,Data Expert,Tester** | [@amitanshdhairya-jpg](https://github.com/amitanshdhairya-jpg) |
-| **Tanmay Kashyap** | Team Member | [@tanmaykashyap911](https://github.com/tanmaykashyap911) |
+| **Tanmay Kashyap** |sabh kho de apna aapa m sabka papaaaa | [@tanmaykashyap911](https://github.com/tanmaykashyap911) |
 | **Paridhi Agarwal** | **Video producer, Prototype builder,Tester**| [@agarwalparidhi867-cmyk](https://github.com/agarwalparidhi867-cmyk) |
 | **Prakhar Pawar** | Team Member | [@pawarprakhar1-boop](https://github.com/pawarprakhar1-boop) |
